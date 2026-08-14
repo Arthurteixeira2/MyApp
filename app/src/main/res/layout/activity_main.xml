@@ -53,4 +53,5 @@
         android:layout_height="wrap_content"
         android:text="CADASTRAR"></com.google.android.material.button.MaterialButton>
 
+        <
 </LinearLayout>
